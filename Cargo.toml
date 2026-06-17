@@ -1,0 +1,17 @@
+[package]
+name = "rmerge-cli"
+version = "0.1.0"
+edition = "2021"
+authors = ["Natalia Wisniewski"]
+license = "MIT"
+description = "Merge overlapping numeric ranges from a text file"
+
+[lib]
+name = "rmerge"
+path = "src/lib.rs"
+
+[[bin]]
+name = "rmerge"
+path = "src/main.rs"
+
+[dependencies]
